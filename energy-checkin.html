@@ -65,7 +65,7 @@
       justify-content: center;
       align-items: center;
       min-height: 100vh;
-      padding: 16px;
+      padding: 10px;
       transition: background-color 0.25s ease, color 0.25s ease;
     }
 
@@ -75,9 +75,10 @@
       background-color: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 22px;
-      padding: 24px;
+      padding: 16px 18px;
       width: 100%;
       max-width: 360px;
+      min-width: 0;
       display: flex;
       flex-direction: column;
       box-shadow: 0 8px 24px rgba(47, 58, 50, 0.08);
@@ -88,7 +89,7 @@
       justify-content: space-between;
       align-items: center;
       width: 100%;
-      margin-bottom: 16px;
+      margin-bottom: 10px;
     }
 
     .brand {
@@ -135,27 +136,28 @@
       font-size: 12.5px;
       font-style: italic;
       color: var(--text-muted);
-      margin-bottom: 18px;
+      margin-bottom: 12px;
       line-height: 1.4;
     }
 
     .battery-grid {
       display: flex;
-      gap: 10px;
+      gap: 8px;
       width: 100%;
-      margin-bottom: 20px;
+      margin-bottom: 14px;
     }
 
     .level-card {
       flex: 1;
-      padding: 14px 8px;
+      min-width: 0;
+      padding: 10px 6px;
       border-radius: 14px;
       background: var(--chip-bg);
       border: 1px solid var(--chip-border);
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       cursor: pointer;
       transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
     }
@@ -199,10 +201,10 @@
       background: var(--chip-bg);
       border: 1px solid var(--chip-border);
       border-radius: 14px;
-      padding: 16px;
+      padding: 12px 14px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
       animation: fadeIn 0.3s ease;
     }
 
